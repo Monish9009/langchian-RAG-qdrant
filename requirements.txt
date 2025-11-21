@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+langchain-community
+qdrant-client==1.16.0
+pypdf
+python-dotenv
+pydantic
+python-multipart
+ruff
+
